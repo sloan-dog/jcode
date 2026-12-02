@@ -1,0 +1,124 @@
+.github/workflows/ci.yml
+  h_7997788d06a308 324-329
+Cargo.lock
+  h_7997788d06a308 1808,1813-1814,1816,1820-1822,1825-1826,2425,7050,7867,7926,8027-8035,8063-8068,8210-8235,8769-8777,8788,9117,10308
+Cargo.toml
+  h_7997788d06a308 104,660
+vendor/crossterm/Cargo.toml
+  h_7997788d06a308 1-173
+vendor/crossterm/JCODE_PATCH.md
+  h_7997788d06a308 1-53
+vendor/crossterm/LICENSE
+  h_7997788d06a308 1-21
+vendor/crossterm/README.md
+  h_7997788d06a308 1-222
+vendor/crossterm/src/ansi_support.rs
+  h_7997788d06a308 1-46
+vendor/crossterm/src/clipboard.rs
+  h_7997788d06a308 1-308
+vendor/crossterm/src/command.rs
+  h_7997788d06a308 1-295
+vendor/crossterm/src/cursor.rs
+  h_7997788d06a308 1-504
+vendor/crossterm/src/cursor/sys.rs
+  h_7997788d06a308 1-20
+vendor/crossterm/src/cursor/sys/unix.rs
+  h_7997788d06a308 1-56
+vendor/crossterm/src/cursor/sys/windows.rs
+  h_7997788d06a308 1-343
+vendor/crossterm/src/event.rs
+  h_7997788d06a308 1-1747
+vendor/crossterm/src/event/filter.rs
+  h_7997788d06a308 1-115
+vendor/crossterm/src/event/read.rs
+  h_7997788d06a308 1-436
+vendor/crossterm/src/event/source.rs
+  h_7997788d06a308 1-27
+vendor/crossterm/src/event/source/unix.rs
+  h_7997788d06a308 1-13
+vendor/crossterm/src/event/source/unix/mio.rs
+  h_7997788d06a308 1-178
+vendor/crossterm/src/event/source/unix/parser.rs
+  h_7997788d06a308 1-217
+vendor/crossterm/src/event/source/unix/tty.rs
+  h_7997788d06a308 1-217
+vendor/crossterm/src/event/source/windows.rs
+  h_7997788d06a308 1-100
+vendor/crossterm/src/event/stream.rs
+  h_7997788d06a308 1-146
+vendor/crossterm/src/event/sys.rs
+  h_7997788d06a308 1-9
+vendor/crossterm/src/event/sys/unix.rs
+  h_7997788d06a308 1-5
+vendor/crossterm/src/event/sys/unix/parse.rs
+  h_7997788d06a308 1-1506
+vendor/crossterm/src/event/sys/unix/waker.rs
+  h_7997788d06a308 1-11
+vendor/crossterm/src/event/sys/unix/waker/mio.rs
+  h_7997788d06a308 1-34
+vendor/crossterm/src/event/sys/unix/waker/tty.rs
+  h_7997788d06a308 1-28
+vendor/crossterm/src/event/sys/windows.rs
+  h_7997788d06a308 1-48
+vendor/crossterm/src/event/sys/windows/parse.rs
+  h_7997788d06a308 1-378
+vendor/crossterm/src/event/sys/windows/poll.rs
+  h_7997788d06a308 1-86
+vendor/crossterm/src/event/sys/windows/waker.rs
+  h_7997788d06a308 1-40
+vendor/crossterm/src/event/timeout.rs
+  h_7997788d06a308 1-92
+vendor/crossterm/src/lib.rs
+  h_7997788d06a308 1-263
+vendor/crossterm/src/macros.rs
+  h_7997788d06a308 1-378
+vendor/crossterm/src/style.rs
+  h_7997788d06a308 1-621
+vendor/crossterm/src/style/attributes.rs
+  h_7997788d06a308 1-150
+vendor/crossterm/src/style/content_style.rs
+  h_7997788d06a308 1-43
+vendor/crossterm/src/style/styled_content.rs
+  h_7997788d06a308 1-77
+vendor/crossterm/src/style/stylize.rs
+  h_7997788d06a308 1-200
+vendor/crossterm/src/style/sys.rs
+  h_7997788d06a308 1-2
+vendor/crossterm/src/style/sys/windows.rs
+  h_7997788d06a308 1-204
+vendor/crossterm/src/style/types.rs
+  h_7997788d06a308 1-6
+vendor/crossterm/src/style/types/attribute.rs
+  h_7997788d06a308 1-183
+vendor/crossterm/src/style/types/color.rs
+  h_7997788d06a308 1-512
+vendor/crossterm/src/style/types/colored.rs
+  h_7997788d06a308 1-320
+vendor/crossterm/src/style/types/colors.rs
+  h_7997788d06a308 1-234
+vendor/crossterm/src/terminal.rs
+  h_7997788d06a308 1-568
+vendor/crossterm/src/terminal/sys.rs
+  h_7997788d06a308 1-27
+vendor/crossterm/src/terminal/sys/file_descriptor.rs
+  h_7997788d06a308 1-154
+vendor/crossterm/src/terminal/sys/unix.rs
+  h_7997788d06a308 1-326
+vendor/crossterm/src/terminal/sys/windows.rs
+  h_7997788d06a308 1-471
+vendor/crossterm/src/tty.rs
+  h_7997788d06a308 1-54
+vendor/crossterm/tests/fragmented_input.rs
+  h_7997788d06a308 1-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0f225915d038f290a83f4731fcc06776c137a744",
+  "prompts": {},
+  "humans": {
+    "h_7997788d06a308": {
+      "author": "sloan <comms69@pm.me>"
+    }
+  }
+}
